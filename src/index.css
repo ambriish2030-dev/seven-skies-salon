@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme{--color-ink:#02110C;--color-olive:#1A422F;--color-cream:#F3EBD6;--color-gold:#C69A62;--font-display:Gloock,Georgia,serif;--font-sans:Figtree,system-ui,sans-serif}
+@layer base{
+body{@apply bg-cream text-ink font-sans leading-relaxed;overflow-x:clip}
+h1,h2,h3{@apply font-display leading-[1.08] text-balance}
+h2{@apply text-3xl md:text-5xl}
+}
+@layer components{
+.wrap{@apply mx-auto max-w-7xl px-5 md:px-10}
+.btn{@apply inline-flex min-h-12 items-center justify-center rounded-full px-6 font-semibold bg-olive text-cream transition hover:brightness-125 active:scale-95 cursor-pointer}
+.btn-gold{@apply bg-gold text-ink}
+.arch{border-radius:999px 999px 6px 6px}
+}
+input,select,textarea{@apply mt-1 w-full rounded-md border border-olive/50 bg-white p-3}
+:focus-visible{outline:3px solid #C69A62;outline-offset:3px}
+dialog::backdrop{background:rgb(2 17 12/.9)}
